@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <img src="/logo mueblesclassic.png" alt="Muebles Classic Logo" className="h-8 w-8 rounded" />
+              <img src="/logo-mueblesclassic.webp" alt="Muebles Classic Logo" className="h-8 w-8 rounded" />
               <span className="text-xl font-bold text-primary-foreground">Muebles Classic</span>
             </div>
             <p className="text-sm text-primary-foreground/80">

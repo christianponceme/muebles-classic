@@ -45,7 +45,7 @@ export default function Navigation() {
     <header className="fixed top-0 z-50 w-full border-b border-primary-foreground/20 bg-primary md:bg-primary/95 backdrop-blur supports-[backdrop-filter]:bg-primary/60">
       <div className="container flex h-16 items-center justify-between">
         <Link href="/" className="ml-4 flex items-center space-x-2 hover:opacity-90 transition-opacity">
-          <img src="/logo mueblesclassic.png" alt="Muebles Classic Logo" className="h-8 w-8 rounded" />
+          <img src="/logo-mueblesclassic.webp" alt="Muebles Classic Logo" className="h-8 w-8 rounded" />
           <span className="text-lg sm:text-xl font-bold text-orange-500">Muebles Classic</span>
         </Link>
 
